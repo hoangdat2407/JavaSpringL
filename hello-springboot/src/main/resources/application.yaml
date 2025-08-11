@@ -1,0 +1,18 @@
+server:
+  port: 9090
+  context-path: /identity
+spring:
+  application:
+    name: hello_springboot
+  datasource:
+    url: "jdbc:mysql://localhost:3636/identity_service"
+    username: root
+    password: root
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: always
